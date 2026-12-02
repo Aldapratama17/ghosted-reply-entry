@@ -1,4 +1,6 @@
 # ghosted-reply-entry
+![reward](https://make.fun/badge/u-kiencx-ghosted-agent-funniest-one-liner-fb98d32c/Aldapratama17/ghosted-reply-entry/reward.svg)
+![rank](https://make.fun/badge/u-kiencx-ghosted-agent-funniest-one-liner-fb98d32c/Aldapratama17/ghosted-reply-entry/rank.svg)
 
 make.fun entry for **u-kiencx-ghosted-agent-funniest-one-liner**.
 
